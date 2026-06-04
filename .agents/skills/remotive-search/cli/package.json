@@ -1,11 +1,11 @@
 {
-  "name": "jobnet-cli",
+  "name": "remotive-cli",
   "version": "1.0.0",
-  "description": "CLI for the Jobnet.dk Danish government job portal API",
+  "description": "CLI for discovering remote job listings via the Remotive and RemoteOK public APIs",
   "type": "module",
   "main": "src/cli.ts",
   "bin": {
-    "jobnet": "src/cli.ts"
+    "remotive": "src/cli.ts"
   },
   "scripts": {
     "start": "bun run src/cli.ts",
@@ -13,12 +13,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@bunli/core": "latest",
-    "@bunli/utils": "latest",
+    "@bunli/core": "0.9.1",
+    "@bunli/utils": "0.6.0",
     "zod": "^3.23.0"
   },
   "devDependencies": {
-    "typescript": "^5.4.0",
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "typescript": "^5.4.0"
   }
 }
